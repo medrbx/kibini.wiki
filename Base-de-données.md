@@ -46,4 +46,4 @@ Ces données sont importées par [[import manuel]] chaque mardi.
 Voir [scripts/statdb_entrees.pl](https://github.com/medrbx/kibini/blob/master/scripts/statdb_entrees.pl) . 
 
 # Lancement des scripts
-Le lancement des scripts d'alimentation de la base de données s'effectue via [[crontab]].
+Le lancement des scripts d'alimentation de la base de données s'effectue via crontab, chaque matin à 1h, et le fichier de lancement [scripts/crontab_lanceur.sh](https://github.com/medrbx/kibini/blob/master/scripts/crontab_lanceur.sh).
