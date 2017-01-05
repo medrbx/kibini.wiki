@@ -3,7 +3,7 @@
 ## Données en provenance de Koha
 ### Pré-requis : disposer d'une base miroir de la base Koha de production
 Sur la même instance MySQL que statdb, on dispose d'une copie de la base Koha de production, appelée koha_prod.  
-Cette copie est mise à jour chaque nuit, via [scripts/statdb_load_koha_prod.pl](https://github.com/medrbx/kibini/blob/master/scripts/statdb_load_koha_prod.pl) .  
+Cette copie est mise à jour chaque nuit, via [bin/statdb_load_koha_prod.pl](https://github.com/medrbx/kibini/blob/master/bin/statdb_load_koha_prod.pl) .  
 Attention : cela implique en parallèle la mise ne place d'un dump quotidien sur le serveur koha de production.  
 
 ### Import des prêts et retours dans statdb.stat_issues
