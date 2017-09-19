@@ -45,5 +45,11 @@ La table statdb.stat_entrees est utilisée pour archiver les statistiques fourni
 Ces données sont importées par [[import manuel]] chaque mardi.  
 Voir [bin/statdb_entrees.pl](https://github.com/medrbx/kibini/blob/master/bin/statdb_entrees.pl) . 
 
+## Données en provenance du portail 
+### Import des statistiques d'entrées dans statdb.stat_web2
+La table statdb.stat_web2 est utilisée pour archiver les statistiques fournies par l'outil Piwik.  
+Ces données sont importées par [[import manuel]] chaque mardi.  
+Voir [bin/statdb_web2.pl](https://github.com/medrbx/kibini/blob/master/bin/statdb_web2.pl) . 
+
 # Lancement des scripts
 Le lancement des scripts d'alimentation de la base de données s'effectue via crontab, chaque matin à 1h, et le fichier de lancement [bin/crontab_lanceur.sh](https://github.com/medrbx/kibini/blob/master/bin/crontab_lanceur.sh).
