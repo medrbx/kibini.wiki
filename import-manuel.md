@@ -13,3 +13,11 @@ Chaque mardi :
 * lancer la commande :  
 ```$ perl /home/kibini/kibini_prod/bin/statdb_webkiosk.pl```  
 * supprimer le fichier de données
+
+# Données portail
+Chaque mardi : 
+* se connecter au serveur sous le user kibini,
+* décharger les données portail dans /home/kibini, le fichier doit s'appeler "stat_web.csv"
+* lancer la commande :  
+```$ perl /home/kibini/kibini_prod/bin/statdb_web2.pl```  
+* supprimer le fichier de données
