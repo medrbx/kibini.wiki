@@ -11,7 +11,8 @@ Chaque mardi :
 * se connecter au serveur sous le user kibini,
 * décharger les données webkiosk dans /home/kibini, les fichiers doivent s'appeler "wk_users_logs_consommations.csv" et "wk_web_wifi_logs.csv".
 * lancer successivement les commandes :  
-```$ perl /home/kibini/kibini_prod/bin/statdb_webkiosk.pl
+```
+$ perl /home/kibini/kibini_prod/bin/statdb_webkiosk.pl
 $ perl /home/kibini/kibini_prod/bin/statdb_wifi.pl
 ```  
 * supprimer les fichiers de données
