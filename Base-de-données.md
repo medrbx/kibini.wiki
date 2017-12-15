@@ -27,10 +27,15 @@ Elle est alimentée chaque mardi.
 Voir [bin/statdb_items_borrowers.pl](https://github.com/medrbx/kibini/blob/master/bin/statdb_items_borrowers.pl) .  
 
 ## Données en provenance de Webkiosk
-### Import des statistiques Webkiosk dans statdb.stat_webkiosk
-La table statdb.stat_webkiosk est utilisée pour archiver les statistiques fournies par webkiosk.  Attention, les connexions sont wi-fi n'en font pour le moment pas partie.  
+### Import des statistiques de connexions Webkiosk dans statdb.stat_webkiosk
+La table statdb.stat_webkiosk est utilisée pour archiver les statistiques fournies par webkiosk.  Attention, les connexions sont wi-fi n'en font pas partie.  
 Ces données sont importées par [[import manuel]] chaque mardi.  
 Voir [bin/statdb_webkiosk.pl](https://github.com/medrbx/kibini/blob/master/bin/statdb_webkiosk.pl) . 
+
+### Import des statistiques d'usage du wifi dans statdb.stat_wifi
+La table statdb.stat_wifi est utilisée pour archiver les statistiques d'utilisation du wifi fournies par webkiosk.   
+Ces données sont importées par [[import manuel]] chaque mardi.  
+Voir [bin/statdb_wifi.pl](https://github.com/medrbx/kibini/blob/master/bin/statdb_wifi.pl) . 
 
 ## Données en provenance des bornes RFID
 ### Import des statistiques d'usage des bornes RFID dans statdb.stat_nedap  
